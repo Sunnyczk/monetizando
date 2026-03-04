@@ -80,6 +80,8 @@ Before deploying, add these environment variables in the Vercel project settings
 
 You can copy the variable names from `.env.example`.
 
+If these variables are missing in Vercel, the application will now show a deployment configuration screen instead of failing with a blank page.
+
 Deployment flow:
 
 1. Import the repository into Vercel.
