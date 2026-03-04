@@ -1,0 +1,16 @@
+project_id = "cxtywprfplikfsobdbgu"
+
+[functions.create-pix-payment]
+verify_jwt = false
+
+[functions.create-credit-card-payment]
+verify_jwt = false
+
+[functions.get-pix-qrcode]
+verify_jwt = false
+
+[functions.asaas-webhook]
+verify_jwt = false
+
+[functions.safe-invest]
+verify_jwt = false

@@ -1,0 +1,1 @@
+export const MIN_INVESTMENT_AMOUNT = 50;
